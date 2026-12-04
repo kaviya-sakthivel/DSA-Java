@@ -9,3 +9,19 @@ This repository contains my LeetCode solutions as I learn and improve my problem
 **Platform:** LeetCode
 
 More solutions will be added as I continue learning. 🚀
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+<!---LeetCode Topics End-->
